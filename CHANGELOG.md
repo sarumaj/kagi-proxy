@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 0.0.27 - 2026-11-30
+
+### Dependencies
+
+- update module github.com/klauspost/compress to v1.20.5
+
 ## 0.0.26 - 2026-11-16
 
 ### Dependencies
@@ -19,4 +25,3 @@ Unreleased section.
 - update module github.com/andybalholm/brotli to v1.2.8
 - update module github.com/gin-contrib/zap to v1.1.10
 - update module github.com/klauspost/compress to v1.20.3
-
