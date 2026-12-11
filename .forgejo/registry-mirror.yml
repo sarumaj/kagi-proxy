@@ -1,0 +1,9 @@
+# The images of this repository that the homelab runs or builds on, for the registry mirror bot
+# (HomeLab's docs/services/09_forgejo-ci.md#registry-mirror): the app panel builds the Dockerfile
+# on apps. The bot reads these files at the default branch itself (FROM lines, Compose's image:
+# lines) and keeps a copy of each image in Forgejo's registry, which stands in when the image's
+# own registry fails.
+---
+discover:
+  files:
+    - Dockerfile
