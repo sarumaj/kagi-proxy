@@ -1,0 +1,24 @@
+---
+# Asks the registry mirror bot to copy the images this repository names
+# (.forgejo/registry-mirror.yml) when main changes one of its files: the bot has no schedule. It
+# reads main itself, not this run's commit. The secret is set by HomeLab (role forgejo): a token
+# for the bot's Actions alone (it starts, reruns and cancels the bot's runs and reads their logs;
+# it reads no code and pushes nothing).
+name: Registry mirror
+"on":
+  push:
+    branches: [main]
+    paths:
+      - .forgejo/registry-mirror.yml
+      - .forgejo/workflows/registry-mirror.yml
+      - Dockerfile
+
+jobs:
+  dispatch:
+    runs-on: docker
+    timeout-minutes: 5
+    steps:
+      - name: Ask the registry mirror bot
+        uses: https://git.ciepiela.org/dawid/ci-actions/registry-mirror@main
+        with:
+          token: ${{ secrets.REGISTRY_MIRROR_DISPATCH_TOKEN }}
