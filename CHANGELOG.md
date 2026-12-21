@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 0.0.29 - 2026-12-21
+
+### Dependencies
+
+- update all non-major dependencies
+- update module github.com/gin-contrib/sessions to v1.1.5
+
 ## 0.0.28 - 2026-12-14
 
 ### Dependencies
