@@ -4,10 +4,10 @@ go 1.27.0
 
 require (
 	github.com/andybalholm/brotli v1.3.0
-	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-contrib/sessions v1.1.6
-	github.com/gin-contrib/zap v1.1.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-contrib/cors v1.7.13
+	github.com/gin-contrib/sessions v1.1.7
+	github.com/gin-contrib/zap v1.1.13
+	github.com/gin-gonic/gin v1.13.0
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/sessions v1.4.0
 	github.com/hashicorp/golang-lru/v2 v2.0.7
